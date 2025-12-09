@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Developers | Pothole Mapper</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-blue-600 shadow-md p-4 text-white">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Pothole Mapper 🗺️</h1>
+            <nav>
+                <a href="index.html" class="px-3 py-2 hover:bg-blue-700 rounded transition">Home</a>
+                <a href="about.html" class="px-3 py-2 hover:bg-blue-700 rounded transition">About</a>
+                <a href="login.html" class="px-3 py-2 bg-green-500 hover:bg-green-600 rounded ml-4 transition">Login /
+                    Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bg-[url('./images/bg.jpg')] bg-cover bg-center h-64 flex items-center justify-center">
+        <div class="bg-blue-600 p-6 rounded-lg text-center max-w-3xl">
+            <h2 class="text-3xl font-bold text-white mb-4">About Pothole Mapper</h2>
+            <p class="text-white text-sm">
+                A simple reporting system where users can submit pothole issues by entering location, description, and
+                optional images.
+                JavaScript saves each report to localStorage and displays them in a sortable list with an upvote feature
+                that helps highlight the most urgent potholes.
+                The goal is to promote safer roads and support more resilient city maintenance.
+            </p>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <main class="flex-grow max-w-6xl mx-auto p-6">
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+            <!-- Gene Paul Lazaro -->
+            <div class="bg-white rounded-lg shadow p-6">
+                <img src="./images/crt_gpl.jpg" alt="Gene Paul Lazaro"
+                    class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+                <h3 class="text-xl font-semibold">Gene Paul Lazaro</h3>
+                <p class="text-blue-600 font-medium mb-2">Team Lead</p>
+                <p class="text-gray-700 text-sm">Hi, my name is Gene Paul Lazaro, and I’m the Team Lead of this group.
+                    I’m learning about creating modern, user-friendly websites and always eager to improve.</p>
+            </div>
+            <!-- CJ Tome -->
+            <div class="bg-white rounded-lg shadow p-6">
+                <img src="./images/crt_cjt.jpg" alt="CJ Tome" class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+                <h3 class="text-xl font-semibold">CJ Tome</h3>
+                <p class="text-blue-600 font-medium mb-2">Multimedia / Designer</p>
+                <p class="text-gray-700 text-sm">Hello, my name is CJ Tome, and I am the Multimedia Creator of this
+                    group. I focus on photography, graphic design, and content creation to make our website visually
+                    engaging and professional.</p>
+            </div>
+            <!-- Sean Godwyn Sante -->
+            <div class="bg-white rounded-lg shadow p-6">
+                <img src="./images/crt_sgls.jpg" alt="Sean Godwyn Sante"
+                    class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+                <h3 class="text-xl font-semibold">Sean Godwyn Sante</h3>
+                <p class="text-blue-600 font-medium mb-2">Web Developer </p>
+                <p class="text-gray-700 text-sm">Hi, my name is Sean Godwyn Sante, and I am the Web Developer / Designer
+                    of this group. I'm learning to code and design responsive websites, excited to practice my skills
+                    and contribute to creating our projects.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-4 text-center text-gray-500 text-sm border-t bg-white mt-auto">
+        Developed by: <span class="font-semibold text-gray-600">Sean Godwyn Sante</span> |
+        <span class="font-semibold text-gray-600">CJ Tome</span> |
+        <span class="font-semibold text-gray-600">Gene Paul Lazaro</span>
+    </footer>
+
+</body>
+
+</html>
